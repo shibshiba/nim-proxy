@@ -31,8 +31,8 @@ const ENABLE_THINKING_MODE = true; // Set to true to enable thinking mode
 const MODEL_MAPPING = {
   'glm-5.3-flash': 'z-ai/glm-5.3-flash',
   'minimax-m3.1': 'minimaxai/minimax-m3.1-flash',
-  'mistal-4': 'mistralai/mistral-large-4-1t-a52b',
-  'gemma': 'google/diffusiongemma-26b-a4b-it',
+  'qwen': 'qwen/qwen4-35b-a3b'
+  'nemo': 'nvidia/nemotron-3.5-super-vl-120b-a12b'
   'kimi-k3.1-pro': 'moonshotai/kimi-k3.1-pro',
   'kimi-k2.6': 'moonshotai/kimi-k2.6',
   'deepseek': 'deepseek-ai/deepseek-v4.1-flash',
@@ -44,8 +44,8 @@ const MODEL_MAPPING = {
 const THINKING_CAPABLE_MODELS = new Set([
   'z-ai/glm-5.3-flash',
   'minimaxai/minimax-m3.1-flash',
-  'mistralai/mistral-large-4-1t-a52b',
-  'google/diffusiongemma-26b-a4b-it',
+  'qwen/qwen4-35b-a3b'
+  'nvidia/nemotron-3.5-super-vl-120b-a12b'
   'moonshotai/kimi-k3.1-pro',
   'moonshotai/kimi-k2.6',
   'deepseek-ai/deepseek-v4.1-flash',
